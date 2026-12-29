@@ -1,0 +1,9 @@
+data/input/vids/
+recordings/
+fishbase.txt
+venv
+__pycache__
+models/unused
+captures/
+data/
+logs/
