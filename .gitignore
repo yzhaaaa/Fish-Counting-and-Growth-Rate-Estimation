@@ -7,3 +7,4 @@ models/unused
 captures/
 data/
 logs/
+.vscode
