@@ -14,10 +14,10 @@ DISCONNECT_TIMEOUT = 600
 
 # pre-trained models and inference configurations
 # OBJECT_DETECTION_MODEL = 'models/object-detection_ncnn_model'
-OBJECT_DETECTION_MODEL = 'models/obj-detection-640_ncnn_model'
-OBJ_CONF = 0.5
+OBJECT_DETECTION_MODEL = 'models/obj-detection-640-ft1_ncnn_model'
+OBJ_CONF = 0.3
 OBJ_IMG_SZ = (448, 640)  # 320, 480, 640
-OBJ_IOU = 0.7
+OBJ_IOU = 0.5
 OBJ_VERBOSE = False
 
 # backup for size estimation
@@ -48,4 +48,5 @@ ALLOMETRIC_EXPONENT = 3.050  # b (growth exponent)
 # for calibration
 # PIXELS_PER_CM = 865 / 7
 # PIXELS_PER_CM = 392 / 7
-PIXELS_PER_CM = 25.4 / 475
+# PIXELS_PER_CM = 25.4 / 475
+PIXELS_PER_CM = 9.3875

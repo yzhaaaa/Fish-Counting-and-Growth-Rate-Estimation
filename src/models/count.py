@@ -59,7 +59,7 @@ def merge_close(points, min_dist):
     merged = []
     for a, c, length_cm, box_idx in points:
         for i, (ma, mc, m_len, box_indices) in enumerate(merged):
-            if (a - ma) ** 2 + (c - mc) ** 2 <= min_dist ** 2:
+            if (a - ma) * 2 + (c - mc) * 2 <= min_dist ** 2:
                 if m_len is not None and length_cm is not None:
                     avg_len = round((m_len + length_cm) / 2, 2)
                 else:
@@ -175,17 +175,17 @@ class FlowTracker:
 
 class FishCounter:
     FLOW_AXIS = "x"
-    DIRECTION = +1
-    GATE_ACROSS = 40
+    DIRECTION = -1
+    GATE_ACROSS = 25
     MAX_STEP = 120
     BACK_TOL = 15
-    PRED_TOL = 40
-    MAX_AGE = 4
-    MERGE_DIST = 50
+    PRED_TOL = 25
+    MAX_AGE = 2
+    MERGE_DIST = 15
     SLOW_V = 8.0
     SLOW_AGE = 5
     DUP_RADIUS = 40
-    DISPLAY_FPS_CAP = 30  # max feed rate (the Tk window polls at ~30 FPS anyway)
+    DISPLAY_FPS_CAP = 30
 
     def __init__(self, source: Union[int, str] = 0):
         self.camera = CameraStreamer(source)
